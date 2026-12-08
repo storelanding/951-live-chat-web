@@ -1,0 +1,47 @@
+{
+  "appName": "Live Chat AI",
+  "tagline": "",
+  "description": "",
+  "features": [
+    "Discover AI characters",
+    "Text chat",
+    "Live voice calls",
+    "Mini-games",
+    "Recent chats",
+    "Character memories"
+  ],
+  "languages": ["en"],
+  "companyName": "Clevermind AI",
+  "companyAddress": "",
+  "contactEmail": "hurph96620@gmail.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Firebase Analytics",
+    "Google Analytics",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": "com.aicharacter.livechat",
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": "https://liveassistance-ai.vercel.app",
+  "hosting": "vercel",
+  "images": [
+    {"file": "assets/img/discover.webp", "source": "design", "screen": "S-04-home", "feature": "Discover AI characters"},
+    {"file": "assets/img/chat.webp", "source": "design", "screen": "S-06-chat-room", "feature": "Text chat"},
+    {"file": "assets/img/call.webp", "source": "design", "screen": "S-07-live-call", "feature": "Live voice calls"},
+    {"file": "assets/img/trivia.webp", "source": "design", "screen": "S-08-trivia", "feature": "Mini-games"},
+    {"file": "assets/img/chats.webp", "source": "design", "screen": "S-14-chats", "feature": "Recent chats"},
+    {"file": "assets/img/memory.webp", "source": "design", "screen": "S-18-memory", "feature": "Character memories"}
+  ]
+}

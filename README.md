@@ -12,6 +12,7 @@ Nếu đổi tên miền, cập nhật `site.json`, URL tuyệt đối trong `in
 ## Google Play
 
 - Privacy Policy URL là `https://liveassistance-ai.vercel.app/policies.html`.
+- Data deletion URL là `https://liveassistance-ai.vercel.app/policies.html#delete-data`.
 - Phục vụ `https://liveassistance-ai.vercel.app/app-ads.txt` ở gốc tên miền trùng với website nhà phát triển khai báo trên Google Play.
 
 Xem `site.json` để đối chiếu metadata, tính năng và nguồn các ảnh mockup.

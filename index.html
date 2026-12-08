@@ -22,17 +22,67 @@
       "url": "https://liveassistance-ai.vercel.app/"
     }
   </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I choose a character?",
+          "acceptedAnswer": {"@type": "Answer", "text": "In Discover, check the featured character under For you, look through Trending or open All characters. Tap a character to see their profile, or use the Chat action on a featured card to open the conversation."}
+        },
+        {
+          "@type": "Question",
+          "name": "What can I send as a first message?",
+          "acceptedAnswer": {"@type": "Answer", "text": "You can type a greeting, ask a question or bring up a topic you’re interested in. If you want an idea, look for the suggested replies in the chat room and tap one to continue the exchange."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I talk to a character out loud?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Tap Call from the character’s chat and allow microphone access when Android asks. Once the call starts, you can speak and use the captions toggle to choose whether to display the character’s words on screen."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I start a mini-game?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Tap Play in the character’s chat and choose a game. Trivia asks you to pick answers against a timer, Speed Caro is a board match, and Tile Current has you swipe to merge matching tiles."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change what a character remembers?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Open Memory for that character to see pinned and recent cards. You can pin a detail so it’s easy to find, edit a card to correct it, or delete a card you no longer want."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I find an earlier conversation?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Open Chats from the app’s bottom navigation. The inbox lists your conversations with characters you’ve already messaged. Select a conversation there to open its chat room and continue from where you left off."}
+        },
+        {
+          "@type": "Question",
+          "name": "How do I delete my data?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Use the Delete account control in Account &amp; Data or email a deletion request to Clevermind AI. The <a href=\"https://liveassistance-ai.vercel.app/policies.html#delete-data\">account and data deletion section</a> explains how to submit the request and what happens after you send it."}
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact support?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Email Clevermind AI at hurph96620@gmail.com for help with Live Chat AI. If you’re reporting an issue, tell us which screen you were on and what you were trying to do when it happened."}
+        }
+      ]
+    }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="header">
+  <header class="header landing-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="" decoding="async">Live Chat AI</a>
       <nav aria-label="Main navigation">
         <a href="#features">Features</a>
-        <a href="#screens">Screens</a>
+        <a href="#how-it-works">How it works</a>
         <a href="#faq">FAQ</a>
+        <a href="policies.html">Privacy</a>
       </nav>
+      <a class="button header-download" href="https://play.google.com/store/apps/details?id=com.aicharacter.livechat">Get it on Google Play</a>
     </div>
   </header>
   <main id="main">
@@ -40,13 +90,35 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <p class="label"><span class="status"></span> Android app on Google Play</p>
-          <h1 id="hero-title">Live Chat <span>AI</span></h1>
-          <p class="lede">Discover AI characters to chat, call and play with. Browse featured and trending characters and choose who you want to meet.</p>
-          <a class="button" href="https://play.google.com/store/apps/details?id=com.aicharacter.livechat">Get the Android app on Google Play <span aria-hidden="true">↗</span></a>
+          <h1 id="hero-title"><span>Live Chat AI</span>Chat, call and play with AI characters</h1>
+          <p class="lede">Open Discover to meet a character and start a conversation. With Live Chat AI for Android, you can trade messages, switch to a voice call or take a break with a mini-game.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.aicharacter.livechat">Get the Android app on Google Play <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#features">See features</a>
+          </div>
         </div>
         <div class="hero-art">
           <div class="phone"><img src="assets/img/discover.webp" width="412" height="915" alt="Discover screen showing Mika and buttons to chat, call or play" fetchpriority="high" decoding="async"></div>
+          <div class="phone hero-phone-secondary"><img src="assets/img/chats.webp" width="412" height="915" alt="Chats inbox for returning to recent conversations" decoding="async"></div>
         </div>
+      </div>
+    </section>
+
+    <ul class="wrap card-grid highlights" aria-label="Ways to spend time with a character">
+      <li><span class="feature-icon" aria-hidden="true">✦</span><strong>Text chat</strong><p>Send a message in your own words or pick a suggested reply to get started.</p></li>
+      <li><span class="feature-icon" aria-hidden="true">◖◗</span><strong>Voice calls</strong><p>Talk out loud and follow the character’s part of the conversation with on-screen captions.</p></li>
+      <li><span class="feature-icon" aria-hidden="true">✚</span><strong>Mini-games</strong><p>Start Trivia or try a board game together, then return to the same chat.</p></li>
+    </ul>
+
+    <section class="wrap section split" aria-labelledby="discover-title">
+      <h2 id="discover-title">Find a character you want to talk to</h2>
+      <div>
+        <p>Sometimes you have a topic in mind. Sometimes you just want to see who’s around. Discover gives you a place to browse before you open a conversation. Start with the featured character for a quick introduction, see who’s trending, or look through the full list. Once someone catches your eye, open their profile or choose an action right from the featured card.</p>
+        <ul>
+          <li>Open <strong>For you</strong> to browse featured characters.</li>
+          <li>Switch to <strong>Trending</strong> to see who’s drawing attention.</li>
+          <li>Use <strong>All characters</strong> to explore the full list.</li>
+        </ul>
       </div>
     </section>
 
@@ -56,9 +128,14 @@
       <div class="feature-list">
         <article class="feature">
           <div class="feature-copy">
-            <span class="feature-icon" aria-hidden="true">✦</span>
-            <h3>Text chat</h3>
-            <p>Send a message to a character and chat in real time. Write your own reply or pick a suggested response.</p>
+            <p class="label">Text chat</p>
+            <h3>Start with a message of your own</h3>
+            <p>The chat room gives the character a place above the conversation, where their expression can change as the exchange unfolds. Type a question, tell them what’s on your mind, or pick one of the suggested replies to keep things moving. The same screen gives you a way to call or start a game with the character.</p>
+            <ul>
+              <li>Send a message using the text field.</li>
+              <li>Tap a quick reply when you want a prompt.</li>
+              <li>Open Call or Play from the conversation.</li>
+            </ul>
           </div>
           <div class="feature-art pink">
             <div class="phone"><img src="assets/img/chat.webp" width="412" height="915" alt="Text conversation with Mika, including suggested replies and a message field" loading="lazy" decoding="async"></div>
@@ -66,9 +143,14 @@
         </article>
         <article class="feature">
           <div class="feature-copy">
-            <span class="feature-icon" aria-hidden="true">◖◗</span>
-            <h3>Live voice calls</h3>
-            <p>Speak with an AI character in a two-way voice call. Follow along with on-screen captions.</p>
+            <p class="label">Live voice calls</p>
+            <h3>Talk out loud and follow along</h3>
+            <p>When you’d rather speak, open Call from the chat room to start a two-way voice conversation. The character takes up the call screen, with captions you can read while listening. The microphone controls and the button to end the call are available on that same screen, so you can stay with the conversation.</p>
+            <ul>
+              <li>Use your microphone to speak to the character.</li>
+              <li>Turn live captions on or off during the call.</li>
+              <li>Use the on-screen control to end the call.</li>
+            </ul>
           </div>
           <div class="feature-art purple">
             <div class="phone"><img src="assets/img/call.webp" width="412" height="915" alt="Live voice call with Mika, captions and microphone controls" loading="lazy" decoding="async"></div>
@@ -76,9 +158,14 @@
         </article>
         <article class="feature">
           <div class="feature-copy">
-            <span class="feature-icon" aria-hidden="true">✚</span>
-            <h3>Mini-games</h3>
-            <p>Play Trivia, Speed Caro or Tile Current with a character. In Trivia, the character comments as you answer.</p>
+            <p class="label">Mini-games</p>
+            <h3>Take a break and play together</h3>
+            <p>Tap Play in the chat to choose a game with the character you’re already talking to. Try a Trivia question and see the character’s commentary, play a board round in Speed Caro, or merge matching tiles in Tile Current. When the round is over, check your result and return to the conversation.</p>
+            <ul>
+              <li>Pick an answer before the timer runs out in Trivia.</li>
+              <li>Choose Speed Caro for a board match.</li>
+              <li>Swipe to merge matching tiles in Tile Current.</li>
+            </ul>
           </div>
           <div class="feature-art mint">
             <div class="phone"><img src="assets/img/trivia.webp" width="412" height="915" alt="Movie trivia with Kai, a timed question and four answer choices" loading="lazy" decoding="async"></div>
@@ -87,46 +174,92 @@
       </div>
     </section>
 
+    <section class="wrap section" aria-labelledby="continue-title">
+      <h2 id="continue-title">Pick up where you left off</h2>
+      <div class="card-grid two-cards">
+        <article><span class="feature-icon" aria-hidden="true">↶</span><h3>Recent chats</h3><p>Open the Chats inbox to find a past conversation and send another message to the same character.</p></article>
+        <article><span class="feature-icon" aria-hidden="true">◇</span><h3>Character memories</h3><p>Review what a character remembers, pin the details you want to keep, or edit and delete individual memory cards.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how-it-works" aria-labelledby="start-title">
+      <h2 id="start-title">Start a conversation</h2>
+      <ol class="steps">
+        <li><h3>Get the Android app</h3><p>Open the Live Chat AI listing in Google Play on your Android device. Once you’ve installed the app, follow the setup prompts to reach Discover.</p></li>
+        <li><h3>Choose a character</h3><p>Look through the featured cards or browse the full character list. Open the profile of someone who interests you, then choose to start a chat.</p></li>
+        <li><h3>Send your first message</h3><p>Say hello in your own words or use a suggested reply. You can open Call or Play later from the same chat if you want.</p></li>
+      </ol>
+    </section>
+
+    <section class="wrap section" aria-labelledby="made-for-title">
+      <h2 id="made-for-title">Find a way to unwind</h2>
+      <div class="card-grid audience">
+        <article><h3>When you have an idea</h3><p>Have a story idea or a lighthearted question? Browse the character profiles, pick someone who fits the conversation, and see where your opening message takes it.</p></article>
+        <article><h3>When you feel like talking</h3><p>If you want to speak instead of typing, open a voice call with a character. You can turn captions on when you want to read along.</p></article>
+        <article><h3>When you have a few minutes</h3><p>Start a mini-game from chat for a change of pace. Try a Trivia round if you feel like answering questions, or pick a board game.</p></article>
+      </div>
+    </section>
+
     <section class="gallery section" id="screens" aria-labelledby="screens-title">
       <div class="wrap">
-        <h2 id="screens-title">Pick up where you left off</h2>
+        <h2 id="screens-title">See the app in action</h2>
+        <p>Design previews of Discover, conversations, calls and games.</p>
         <div class="gallery-track" tabindex="0" role="region" aria-label="Scrollable screenshot gallery">
           <figure>
+            <div class="phone"><img src="assets/img/discover.webp" width="412" height="915" alt="Discover with Mika on the featured character card" loading="lazy" decoding="async"></div>
+            <figcaption>Browse featured AI characters</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><img src="assets/img/chat.webp" width="412" height="915" alt="Chat room with suggested replies and a text field" loading="lazy" decoding="async"></div>
+            <figcaption>Send a text message</figcaption>
+          </figure>
+          <figure>
+            <div class="phone"><img src="assets/img/trivia.webp" width="412" height="915" alt="Trivia question with answer choices and a character reaction" loading="lazy" decoding="async"></div>
+            <figcaption>Play a Trivia round</figcaption>
+          </figure>
+          <figure>
             <div class="phone"><img src="assets/img/chats.webp" width="412" height="915" alt="Chats inbox with recent conversations and character avatars" loading="lazy" decoding="async"></div>
-            <figcaption><h3>Recent chats</h3><p>Reopen a conversation from your inbox.</p></figcaption>
+            <figcaption>Reopen a recent chat</figcaption>
           </figure>
           <figure>
             <div class="phone"><img src="assets/img/memory.webp" width="412" height="915" alt="Mika’s memories with pinned and recent memory cards" loading="lazy" decoding="async"></div>
-            <figcaption><h3>Character memories</h3><p>Pin, edit or delete details a character remembers.</p></figcaption>
+            <figcaption>Review a character’s memories</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <section class="wrap section" aria-labelledby="start-title">
-      <h2 id="start-title">Start a conversation</h2>
-      <ol class="steps">
-        <li><h3>Get the app</h3><p>Open Google Play on your Android device.</p></li>
-        <li><h3>Choose a character</h3><p>Browse Discover and open a character’s chat.</p></li>
-        <li><h3>Send a message</h3><p>Say hello or start with a suggested reply.</p></li>
-      </ol>
+    <section class="wrap section split" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">Privacy and data controls</h2>
+      <div>
+        <ul>
+          <li>Your messages, voice input and AI responses are never used to train AI models.</li>
+          <li>Clevermind AI does not sell your personal information.</li>
+          <li>You can <a href="policies.html#delete-data">request deletion of your account or data</a> at any time.</li>
+        </ul>
+        <p>Read the <a href="policies.html">Privacy Policy</a> for details on data retention, advertising choices and your rights.</p>
+      </div>
     </section>
 
     <section class="wrap section faq" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
       <div>
-        <details><summary>Who is Live Chat AI for?</summary><p>It’s for Android users looking for entertainment through conversations and games with AI characters.</p></details>
-        <details><summary>Can I talk to a character out loud?</summary><p>Yes. Open a character’s chat and tap Call to start a voice conversation.</p></details>
-        <details><summary>Where do I start a mini-game?</summary><p>Tap Play in the chat and choose a game.</p></details>
-        <details><summary>Can I change what a character remembers?</summary><p>Open the character’s memories to pin, edit or delete a memory card.</p></details>
-        <details><summary>Where can I read about privacy?</summary><p>See the <a href="policies.html">Privacy Policy</a> for service providers, advertising controls and privacy requests.</p></details>
+        <details><summary>How do I choose a character?</summary><p>In Discover, check the featured character under For you, look through Trending or open All characters. Tap a character to see their profile, or use the Chat action on a featured card to open the conversation.</p></details>
+        <details><summary>What can I send as a first message?</summary><p>You can type a greeting, ask a question or bring up a topic you’re interested in. If you want an idea, look for the suggested replies in the chat room and tap one to continue the exchange.</p></details>
+        <details><summary>Can I talk to a character out loud?</summary><p>Yes. Tap Call from the character’s chat and allow microphone access when Android asks. Once the call starts, you can speak and use the captions toggle to choose whether to display the character’s words on screen.</p></details>
+        <details><summary>Where do I start a mini-game?</summary><p>Tap Play in the character’s chat and choose a game. Trivia asks you to pick answers against a timer, Speed Caro is a board match, and Tile Current has you swipe to merge matching tiles.</p></details>
+        <details><summary>Can I change what a character remembers?</summary><p>Open Memory for that character to see pinned and recent cards. You can pin a detail so it’s easy to find, edit a card to correct it, or delete a card you no longer want.</p></details>
+        <details><summary>Where do I find an earlier conversation?</summary><p>Open Chats from the app’s bottom navigation. The inbox lists your conversations with characters you’ve already messaged. Select a conversation there to open its chat room and continue from where you left off.</p></details>
+        <details><summary>How do I delete my data?</summary><p>Use the Delete account control in Account &amp; Data or email a deletion request to Clevermind AI. The <a href="policies.html#delete-data">account and data deletion section</a> explains how to submit the request and what happens after you send it.</p></details>
+        <details><summary>How can I contact support?</summary><p>Email Clevermind AI at <a href="mailto:hurph96620@gmail.com">hurph96620@gmail.com</a> for help with Live Chat AI. If you’re reporting an issue, tell us which screen you were on and what you were trying to do when it happened.</p></details>
       </div>
     </section>
 
     <section class="wrap download" aria-labelledby="download-title">
       <div>
-        <h2 id="download-title">Get Live Chat AI</h2>
-        <p>Android app on Google Play</p>
+        <img src="assets/icon.svg" width="48" height="48" alt="" loading="lazy" decoding="async">
+        <h2 id="download-title">Start a chat with an AI character</h2>
+        <p>Get Live Chat AI for Android on Google Play.</p>
       </div>
       <a class="button" href="https://play.google.com/store/apps/details?id=com.aicharacter.livechat">Get the Android app on Google Play <span aria-hidden="true">↗</span></a>
     </section>
@@ -137,11 +270,19 @@
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>© 2026 Clevermind AI</p>
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/icon.svg" width="36" height="36" alt="" loading="lazy" decoding="async">Live Chat AI</a>
+        <p>Chat, call and play with AI characters on Android.</p>
+        <p>© 2026 Clevermind AI</p>
+      </div>
       <nav aria-label="Footer navigation">
         <a href="index.html" aria-current="page">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#faq">FAQ</a>
         <a href="policies.html">Privacy Policy</a>
         <a href="terms.html">Terms</a>
+        <a href="policies.html#delete-data">Delete your data</a>
       </nav>
     </div>
   </footer>
